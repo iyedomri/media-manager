@@ -49,4 +49,4 @@ Add the pull request link or a commit SHA when available so the completed change
 - **What we did:** Renamed `AI_Social_Media_Manager_README.md` to `README.md` without changing its contents, and updated the progress log link.
 - **Branch:** `arena/b7226dbe-media-manager`
 - **Base commit:** `6bba55d994e54b68e7b72764c2421fb872cc96df`
-- **Status:** On the working branch; not yet merged.
+- **Pull request:** [#4](https://github.com/iyedomri/media-manager/pull/4) (`main`)

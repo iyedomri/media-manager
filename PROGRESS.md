@@ -59,3 +59,27 @@ Add the pull request link or a commit SHA when available so the completed change
 - **Base commit:** `a3afecb21c0032817b0e0307ad13cb902a97f9b9`
 - **Commit:** [`60e6849`](https://github.com/iyedomri/media-manager/commit/60e6849)
 - **Pull request:** [#5](https://github.com/iyedomri/media-manager/pull/5) (`main`)
+
+## Step 7 — Add the foundation design
+
+- **Date:** 2026-12-07
+- **What we did:** Added [DESIGN.md](DESIGN.md), the design for plan.md milestone 1 (application foundation): technology decisions, milestone-1 repository layout, backend layering and configuration, auth flow (register/login/me, bcrypt + JWT), SQLite schema for `users` and `processing_jobs`, API surface with the owner-only/404 job rule, frontend page structure, generated OpenAPI client pipeline, local setup commands, and the exit-check test plan. No application code yet.
+- **Files added:**
+  - [`DESIGN.md`](DESIGN.md) — milestone 1 design document.
+  - [`PROGRESS.md`](PROGRESS.md) — this entry.
+- **Branch:** `arena/16c193f6-media-manager`
+- **Base commit:** `a52e50589a66847d1e7bd08b7643b8b247ac4ebd`
+- **Commit:** [`9cd4d0a`](https://github.com/iyedomri/media-manager/commit/9cd4d0a)
+- **Pull request:** [#7](https://github.com/iyedomri/media-manager/pull/7) (`arena/16c193f6-media-manager`)
+- **Status:** On branch; design step only, no plan.md checkboxes changed.
+
+## Step 8 — Build the milestone 1 foundation (frontend + backend)
+
+- **Date:** 2026-12-07
+- **What we did:** Implemented plan.md milestone 1 per [DESIGN.md](DESIGN.md): Next.js 16 frontend (login, register, dashboard pages; bearer-token auth; `/api/*` proxy so the browser never calls localhost directly), FastAPI backend (health, register/login/me, jobs list/detail with owner-only access — another user's job returns 404), SQLite + Alembic initial migration (WAL), generated TypeScript client via `scripts/generate-api-client.sh`, local-setup documentation in [README.md](README.md) including the in-process-runner caveat, and 7 passing integration tests. Verified the exit check (both apps start, login works, health ok, cross-user job isolation) and checked all milestone 1 boxes in [plan.md](plan.md).
+- **Files added:** `backend/` (app, migrations, tests, requirements, `.env.example`), `frontend/` (Next.js app, generated `src/lib/api/schema.d.ts`), `scripts/generate-api-client.sh`, `.gitignore`; **files changed:** `README.md`, `DESIGN.md`, `plan.md`, `PROGRESS.md`.
+- **Branch:** `arena/16c193f6-media-manager`
+- **Base commit:** `a52e50589a66847d1e7bd08b7643b8b247ac4ebd`
+- **Commit:** [`7dab2b7`](https://github.com/iyedomri/media-manager/commit/7dab2b7)
+- **Pull request:** [#7](https://github.com/iyedomri/media-manager/pull/7) (`arena/16c193f6-media-manager`)
+- **Status:** On branch; milestone 1 implemented and verified (tests + live smoke test).

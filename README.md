@@ -162,6 +162,89 @@ Instead of manually managing every stage of content production, the creator work
 - Publishing should include user approval and permission controls.
 - Performance analysis must distinguish correlation from actual causes of success.
 
+## 8. Local Development (Milestone 1)
+
+Architecture and design details live in [STRUCTURE.md](STRUCTURE.md) and [DESIGN.md](DESIGN.md).
+
+### Prerequisites
+
+- **Node.js 20+** (frontend)
+- **Python 3.11+** (backend)
+- FFmpeg/FFprobe are **not** required until milestone 2.
+
+### Backend (FastAPI + SQLite)
+
+```bash
+cd backend
+python3 -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+cp .env.example .env               # then edit values for your machine
+alembic upgrade head               # creates app.db (SQLite, WAL mode)
+uvicorn app.main:app --reload --port 8000
+```
+
+The API is served at `http://localhost:8000` (interactive docs at `/docs`, schema at `/openapi.json`).
+
+**Environment variables** (`backend/.env`):
+
+| Variable | Purpose | Default |
+|---|---|---|
+| `DATABASE_URL` | SQLAlchemy database URL | `sqlite:///./app.db` |
+| `JWT_SECRET` | HMAC key for access tokens — **must** be a long random string outside local dev | dev-only default |
+| `JWT_EXPIRES_MIN` | Access-token lifetime in minutes | `60` |
+| `CORS_ORIGINS` | Comma-separated allowed origins | `http://localhost:3000` |
+| `STORAGE_ROOT` | Media storage root (used from milestone 2) | `../storage` |
+
+### Frontend (Next.js)
+
+```bash
+cd frontend
+npm install
+cp .env.example .env.local         # usually nothing to change
+npm run dev                        # http://localhost:3000
+```
+
+The browser only talks to the frontend origin: `next.config.ts` rewrites `/api/*` to the backend (`http://127.0.0.1:8000`), so no backend URL is hardcoded in browser code.
+
+### Generated API client
+
+The TypeScript client under `frontend/src/lib/api/` is **generated — never edit `schema.d.ts` by hand**.
+
+```bash
+# with the backend running:
+./scripts/generate-api-client.sh
+```
+
+### Milestone 1 endpoints
+
+| Method | Path | Auth |
+|---|---|---|
+| GET | `/api/health` | no |
+| POST | `/api/auth/register` | no |
+| POST | `/api/auth/login` | no |
+| GET | `/api/auth/me` | bearer |
+| GET | `/api/jobs` | bearer (own jobs only) |
+| GET | `/api/jobs/{id}` | bearer (owner only; others get 404) |
+
+### Background jobs caveat
+
+Job **records** persist in SQLite (`processing_jobs`), but the runner that executes jobs will be in-process (`FastAPI BackgroundTasks`) for the prototype: **it does not survive backend restarts** — queued work is lost when the process stops, while finished status records remain. Durable workers (ARQ/RQ) come with the production-readiness milestone.
+
+### Tests
+
+```bash
+cd backend
+.venv/bin/python -m pytest tests -q   # auth, health, cross-user job isolation
+```
+
+### Verify the milestone-1 exit check
+
+1. Start both apps with the commands above.
+2. Open `http://localhost:3000`, register an account, and confirm you land on the dashboard with **System health → ok**.
+3. Sign out, sign back in — session persists via `/api/auth/me`.
+4. Cross-user check: register a second account in a private browser window; it must not see the first account's jobs (API returns 404 for another user's job id).
+
 ---
 
 **Project Vision:** An AI social media manager that doesn't just create content, but learns how to create better content over time.

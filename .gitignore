@@ -1,0 +1,33 @@
+# Dependencies / build
+node_modules/
+.next/
+dist/
+coverage/
+*.egg-info/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local databases (SQLite)
+*.db
+*.db-wal
+*.db-shm
+
+# Local media storage (never commit user files)
+storage/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/

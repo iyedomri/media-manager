@@ -1,6 +1,8 @@
 # Project Progress
 
-This log records what changed and where to find it on GitHub. Append one entry per completed step with the date, what changed, the branch, and the commit SHA or pull request link. Mark whether the work is on the branch or merged into `main`.
+Update this log in the same change as every project addition or modification. Record the date, what changed, the files affected, the exact branch name (including its Arena branch ID), and the base commit SHA. The base commit is the starting point if we need to return to the state before the change.
+
+Add the pull request link or a commit SHA when available so the completed change can still be found if the branch is deleted. Record whether the change is still on the branch or has merged into `main`.
 
 ## Step 1 — Add the project README and structure
 
@@ -10,6 +12,33 @@ This log records what changed and where to find it on GitHub. Append one entry p
   - [`AI_Social_Media_Manager_README.md`](AI_Social_Media_Manager_README.md) — product vision, creator workflow, and the role of the AI manager.
   - [`STRUCTURE.md`](STRUCTURE.md) — proposed architecture, repository layout, and build phases.
 - **Branch:** `arena/44b7762b-media-manager`
+- **Base commit:** `e20c832b47dfd1f7d638563eb2c6572a1b41fd8e`
 - **Commit:** [`4ed2d30`](https://github.com/iyedomri/media-manager/commit/4ed2d30)
 - **Pull request:** [#1](https://github.com/iyedomri/media-manager/pull/1)
 - **Status:** Merged into `main` in [`0129ae7`](https://github.com/iyedomri/media-manager/commit/0129ae7b6ba80163bd2af82f998753c5f46dee8a). No application code was added in this step.
+
+## Step 2 — Add the progress log
+
+- **Date:** 2026-12-07
+- **What we did:** Added `PROGRESS.md` to record project changes and their Git references.
+- **Branch:** `arena/a9989f0d-media-manager`
+- **Base commit:** `0129ae7b6ba80163bd2af82f998753c5f46dee8a`
+- **Commit:** [`6e0b524`](https://github.com/iyedomri/media-manager/commit/6e0b524)
+- **Pull request:** [#2](https://github.com/iyedomri/media-manager/pull/2)
+- **Status:** Merged into `main` in [`e44df3e`](https://github.com/iyedomri/media-manager/commit/e44df3e5bd09bdc36cf7d0e68ac70665150dbccb).
+
+## Step 3 — Require branch IDs for every change
+
+- **Date:** 2026-12-07
+- **What we did:** Updated `PROGRESS.md` to require a branch ID and base commit for every addition or modification.
+- **Branch:** `arena/3dc29a2e-media-manager`
+- **Base commit:** `e44df3e5bd09bdc36cf7d0e68ac70665150dbccb`
+- **Status:** On the working branch; not yet merged.
+
+## Step 4 — Consolidate the project README
+
+- **Date:** 2026-12-07
+- **What we did:** Removed the generic `README.md` and kept `AI_Social_Media_Manager_README.md` unchanged as the only README.
+- **Branch:** `arena/3dc29a2e-media-manager`
+- **Base commit:** `e44df3e5bd09bdc36cf7d0e68ac70665150dbccb`
+- **Status:** On the working branch; not yet merged.

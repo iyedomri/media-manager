@@ -6,12 +6,12 @@ Check a task only when its result has been verified. Check a milestone only when
   - [x] Add the product README and architecture proposal.
   - [x] Add a progress log with Git references.
 
-- [ ] **1. Application foundation**
-  - [ ] Set up the Next.js frontend and single FastAPI backend; document local setup and environment variables.
-  - [ ] Add a health endpoint and connect the frontend with a client generated from FastAPI's OpenAPI schema.
-  - [ ] Configure SQLite and migrations; add users, secure registration and login, and server-side ownership checks.
-  - [ ] Add persistent job records and an authenticated status endpoint. Document that the initial in-process runner does not survive restarts.
-  - [ ] **Exit check:** Start both apps from the documented instructions; verify login, health, and that one user cannot read another user's job.
+- [x] **1. Application foundation**
+  - [x] Set up the Next.js frontend and single FastAPI backend; document local setup and environment variables.
+  - [x] Add a health endpoint and connect the frontend with a client generated from FastAPI's OpenAPI schema.
+  - [x] Configure SQLite and migrations; add users, secure registration and login, and server-side ownership checks.
+  - [x] Add persistent job records and an authenticated status endpoint. Document that the initial in-process runner does not survive restarts.
+  - [x] **Exit check:** Start both apps from the documented instructions; verify login, health, and that one user cannot read another user's job.
 
 - [ ] **2. Media library**
   - [ ] Implement resumable uploads with size and duration limits, FFprobe validation, checksums, and server-generated paths.

@@ -13,7 +13,7 @@ Deliver a runnable Next.js frontend + single FastAPI backend where a user can re
 | Concern | Choice | Rationale |
 |---|---|---|
 | Frontend | Next.js (App Router) + TypeScript | Required by STRUCTURE.md; generated API client fits naturally under `src/lib/api/` |
-| Backend | Python 3.12 + FastAPI + Uvicorn | Single backend for all future logic; OpenAPI schema is free |
+| Backend | Python 3.11+ + FastAPI + Uvicorn | Single backend for all future logic; OpenAPI schema is free |
 | Database | SQLite (WAL mode) + SQLAlchemy 2.x + Alembic | Fastest local setup; migrations from day one so PostgreSQL later is a config change |
 | Password hashing | `bcrypt` | Battle-tested, simple `hash` / `verify` API in `core/security.py` |
 | Auth tokens | JWT (PyJWT), HS256, bearer header | Stateless, easy to enforce in a FastAPI dependency; no session store needed yet |
@@ -115,7 +115,7 @@ Returns `{ "status": "ok", "database": "ok", "version": "..." }`; 503 if the DB 
 ```sql
 users (
   id            INTEGER PRIMARY KEY AUTOINCREMENT,
-  email         TEXT NOT NULL UNIQUE COLLATE NOCASE,
+  email         TEXT NOT NULL UNIQUE,   -- case-insensitivity enforced app-side (repo lookup uses LOWER())
   password_hash TEXT NOT NULL,
   created_at    TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
   updated_at    TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP

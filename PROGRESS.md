@@ -33,7 +33,7 @@ Add the pull request link or a commit SHA when available so the completed change
 - **What we did:** Updated `PROGRESS.md` to require a branch ID and base commit for every addition or modification.
 - **Branch:** `arena/3dc29a2e-media-manager`
 - **Base commit:** `e44df3e5bd09bdc36cf7d0e68ac70665150dbccb`
-- **Status:** On the working branch; not yet merged.
+- **Pull request:** [#3](https://github.com/iyedomri/media-manager/pull/3) (`main`)
 
 ## Step 4 — Consolidate the project README
 
@@ -41,4 +41,4 @@ Add the pull request link or a commit SHA when available so the completed change
 - **What we did:** Removed the generic `README.md` and kept `AI_Social_Media_Manager_README.md` unchanged as the only README.
 - **Branch:** `arena/3dc29a2e-media-manager`
 - **Base commit:** `e44df3e5bd09bdc36cf7d0e68ac70665150dbccb`
-- **Status:** On the working branch; not yet merged.
+- **Pull request:** [#3](https://github.com/iyedomri/media-manager/pull/3) (`main`)

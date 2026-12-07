@@ -59,3 +59,16 @@ Add the pull request link or a commit SHA when available so the completed change
 - **Base commit:** `a3afecb21c0032817b0e0307ad13cb902a97f9b9`
 - **Commit:** [`60e6849`](https://github.com/iyedomri/media-manager/commit/60e6849)
 - **Pull request:** [#5](https://github.com/iyedomri/media-manager/pull/5) (`main`)
+
+## Step 7 — Add the foundation design
+
+- **Date:** 2026-12-07
+- **What we did:** Added [DESIGN.md](DESIGN.md), the design for plan.md milestone 1 (application foundation): technology decisions, milestone-1 repository layout, backend layering and configuration, auth flow (register/login/me, bcrypt + JWT), SQLite schema for `users` and `processing_jobs`, API surface with the owner-only/404 job rule, frontend page structure, generated OpenAPI client pipeline, local setup commands, and the exit-check test plan. No application code yet.
+- **Files added:**
+  - [`DESIGN.md`](DESIGN.md) — milestone 1 design document.
+  - [`PROGRESS.md`](PROGRESS.md) — this entry.
+- **Branch:** `arena/16c193f6-media-manager`
+- **Base commit:** `a52e50589a66847d1e7bd08b7643b8b247ac4ebd`
+- **Commit:** (recorded when pushed)
+- **Pull request:** (recorded when opened)
+- **Status:** On branch; design step only, no plan.md checkboxes changed.

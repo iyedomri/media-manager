@@ -80,6 +80,6 @@ Add the pull request link or a commit SHA when available so the completed change
 - **Files added:** `backend/` (app, migrations, tests, requirements, `.env.example`), `frontend/` (Next.js app, generated `src/lib/api/schema.d.ts`), `scripts/generate-api-client.sh`, `.gitignore`; **files changed:** `README.md`, `DESIGN.md`, `plan.md`, `PROGRESS.md`.
 - **Branch:** `arena/16c193f6-media-manager`
 - **Base commit:** `a52e50589a66847d1e7bd08b7643b8b247ac4ebd`
-- **Commit:** (recorded when pushed)
+- **Commit:** [`7dab2b7`](https://github.com/iyedomri/media-manager/commit/7dab2b7)
 - **Pull request:** [#7](https://github.com/iyedomri/media-manager/pull/7) (`arena/16c193f6-media-manager`)
 - **Status:** On branch; milestone 1 implemented and verified (tests + live smoke test).

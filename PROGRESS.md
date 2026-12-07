@@ -57,3 +57,5 @@ Add the pull request link or a commit SHA when available so the completed change
 - **What we did:** Added [plan.md](plan.md) with milestones, task checkboxes, and exit checks.
 - **Branch:** `arena/1e11a35e-media-manager`
 - **Base commit:** `a3afecb21c0032817b0e0307ad13cb902a97f9b9`
+- **Commit:** [`60e6849`](https://github.com/iyedomri/media-manager/commit/60e6849)
+- **Pull request:** [#5](https://github.com/iyedomri/media-manager/pull/5) (`main`)

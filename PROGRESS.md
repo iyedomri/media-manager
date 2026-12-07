@@ -9,7 +9,7 @@ Add the pull request link or a commit SHA when available so the completed change
 - **Date:** 2026-12-07
 - **What we did:** Added the two supplied documents unchanged to establish the product vision and build plan.
 - **Files added:**
-  - [`AI_Social_Media_Manager_README.md`](AI_Social_Media_Manager_README.md) — product vision, creator workflow, and the role of the AI manager.
+  - `AI_Social_Media_Manager_README.md` (now [`README.md`](README.md)) — product vision, creator workflow, and the role of the AI manager.
   - [`STRUCTURE.md`](STRUCTURE.md) — proposed architecture, repository layout, and build phases.
 - **Branch:** `arena/44b7762b-media-manager`
 - **Base commit:** `e20c832b47dfd1f7d638563eb2c6572a1b41fd8e`
@@ -42,3 +42,11 @@ Add the pull request link or a commit SHA when available so the completed change
 - **Branch:** `arena/3dc29a2e-media-manager`
 - **Base commit:** `e44df3e5bd09bdc36cf7d0e68ac70665150dbccb`
 - **Pull request:** [#3](https://github.com/iyedomri/media-manager/pull/3) (`main`)
+
+## Step 5 — Rename the project README
+
+- **Date:** 2026-12-07
+- **What we did:** Renamed `AI_Social_Media_Manager_README.md` to `README.md` without changing its contents, and updated the progress log link.
+- **Branch:** `arena/b7226dbe-media-manager`
+- **Base commit:** `6bba55d994e54b68e7b72764c2421fb872cc96df`
+- **Pull request:** [#4](https://github.com/iyedomri/media-manager/pull/4) (`main`)

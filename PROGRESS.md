@@ -69,6 +69,6 @@ Add the pull request link or a commit SHA when available so the completed change
   - [`PROGRESS.md`](PROGRESS.md) — this entry.
 - **Branch:** `arena/16c193f6-media-manager`
 - **Base commit:** `a52e50589a66847d1e7bd08b7643b8b247ac4ebd`
-- **Commit:** (recorded when pushed)
-- **Pull request:** (recorded when opened)
+- **Commit:** [`9cd4d0a`](https://github.com/iyedomri/media-manager/commit/9cd4d0a)
+- **Pull request:** [#7](https://github.com/iyedomri/media-manager/pull/7) (`arena/16c193f6-media-manager`)
 - **Status:** On branch; design step only, no plan.md checkboxes changed.
